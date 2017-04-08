@@ -12,6 +12,9 @@ Welcome to the JPay wiki!
 **安利**
 
 [微信公众号开发：订阅号、服务号](http://git.oschina.net/javen205/weixin_guide)
+
 [AndroidStudio多渠道打包](http://blog.csdn.net/zyw_java/article/details/61420290)
+
 [Android依赖管理与私服搭建](http://blog.csdn.net/zyw_java/article/details/60336030)
+
 [Android Studio 上传aar(Library)到JCenter](http://blog.csdn.net/zyw_java/article/details/60336189)
